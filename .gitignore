@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Ignore real research documents (may be copyrighted),
+# but keep the tiny dummy sample_*.txt files
+data/raw_hi/*
+!data/raw_hi/sample_*.txt
+
+data/raw_hinglish/*
+!data/raw_hinglish/sample_*.txt
+
+data/raw_en/*
+!data/raw_en/sample_*.txt

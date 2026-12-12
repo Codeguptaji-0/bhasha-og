@@ -1,0 +1,10 @@
+file,script,chars,words,tokenizer,tokens,tokens_per_word
+data/raw_hi/sample_hi.txt,Hindi,1212,236,o200k_base,389,1.6483
+data/raw_hi/sample_hi.txt,Hindi,1212,236,Qwen/Qwen2.5-0.5B,1131,4.7924
+data/raw_hi/sample_hi.txt,Hindi,1212,236,sarvamai/sarvam-1,322,1.3644
+data/raw_hinglish/sample_hinglish.txt,Hinglish,1290,229,o200k_base,326,1.4236
+data/raw_hinglish/sample_hinglish.txt,Hinglish,1290,229,Qwen/Qwen2.5-0.5B,357,1.559
+data/raw_hinglish/sample_hinglish.txt,Hinglish,1290,229,sarvamai/sarvam-1,464,2.0262
+data/raw_en/sample_en.txt,English,1173,193,o200k_base,221,1.1451
+data/raw_en/sample_en.txt,English,1173,193,Qwen/Qwen2.5-0.5B,222,1.1503
+data/raw_en/sample_en.txt,English,1173,193,sarvamai/sarvam-1,253,1.3109

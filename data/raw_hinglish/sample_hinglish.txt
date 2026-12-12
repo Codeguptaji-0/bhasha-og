@@ -1,0 +1,7 @@
+# Document Systems mein Selective Reading
+
+Aajkal ke software assistants aksar ek chhota sa sawal solve karne ke liye poori text file padh lete hain. Jab document bahut lamba hota hai, toh har shabd ko language model mein bhejna time, memory aur compute budget waste karta hai. Selective reading is problem ko solve karne ke liye pehle ek chhota index banata hai. File ka har hissa ek node ban jata hai jisme ek chhota identifier aur ek brief summary line hoti hai. Poora document load karne ke bajaye, reader sirf chhota index dekhta hai aur sirf wahi do ya teen nodes kholta hai jo user ke sawal se match karte hain.
+
+## Token Cost ke liye Script kyun Zaroori hai
+
+Lekin selective reading bilkul free nahi hoti kyunki index khud bhi tokens kharch karta hai. Asli cost text ki language aur writing script par kaafi depend karti hai. English ke words zyadaatar modern tokenizers mein ek single token ban jaate hain. Iske mukable, Devanagari script mein likhi Hindi ya Roman letters mein likhi Hinglish kai chhote tukdon mein toot sakti hai. Jab koi tokenizer ek word ko teen ya chaar pieces mein todta hai, toh document ki length aur index row ki length dono tezi se badhte hain. Is farq ko naapne se students aur engineers yeh tay kar paate hain ki index kab sach mein tokens bachata hai.

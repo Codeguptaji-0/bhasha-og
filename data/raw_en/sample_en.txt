@@ -1,0 +1,7 @@
+# Selective Reading in Document Systems
+
+Modern software assistants often read entire text files before answering a single small question. When a document is very long, sending every word to a language model wastes time, memory, and compute budget. Selective reading solves this problem by building a compact index first. Each section of the file becomes a node with a short identifier and a brief summary line. Instead of loading the whole document, the reader scans the small index and opens only the two or three nodes that match the user query.
+
+## Why Scripts Matter for Token Cost
+
+However, selective reading is not free because the index itself consumes tokens. The exact cost depends heavily on the language and writing script of the text. English words usually map cleanly to single tokens in most modern tokenizers. By contrast, Hindi written in Devanagari script or Hinglish written in the Latin alphabet can split into many small pieces. When a tokenizer breaks one word into three or four pieces, both the document length and the index row length grow rapidly. Measuring this difference helps students and engineers decide when an index actually saves tokens.
